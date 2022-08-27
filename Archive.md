@@ -1,4 +1,5 @@
-The library keeps a record of all events received because the Telegram Bot API has some limitations:
+The library keeps a record of all events received because the Telegram bot API has many limitations, such as:
 - Retrieve messages by id;
 - List group/channel members;
-- Don't receive a message delete event;
+- Do not receive a message deletion event;
+- Reactions;
