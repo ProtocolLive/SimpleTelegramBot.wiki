@@ -4,4 +4,4 @@ The SimpleTelegramBot are been updated to support various bots with the same eng
 
 Each bot have their own User Commands, admins, databases and modules.
 
-For install other bots, rename the index_SOMENUMBER.php to index.php, and access the page.
+For install other bots, rename to remove numbers from folder install_SOMENUMBER and file index_SOMENUMBER.php, and access the index.php.
