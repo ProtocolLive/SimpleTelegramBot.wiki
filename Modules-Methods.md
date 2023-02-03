@@ -32,7 +32,9 @@ The returned bool tells to the core if he has to continue running other defined 
 That methods are called to integrate core menu  
 ### Buttons
 ```php
-public static function Plugin_Buttons():TblMarkupInline;
+public static function Plugin_Buttons(
+  TblMarkupInline $Markup
+):void{
 ```
 Buttons to be added to module menu  
 ⚠️ Dont use the line 0
