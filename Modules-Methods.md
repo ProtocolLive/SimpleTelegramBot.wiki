@@ -21,12 +21,11 @@ Substitute the AAAAA by the desired command.
 
 ## Listeners (Optional)
 ```php
-public static function Listener_AAAAA():bool;
+public static function Listener_AAAAA():void;
 ```
 That method are called when the specified event occurs.  
 Substitute the AAAAA by the desired event.  
-The supported events can be found in **StbDbListeners** object.  
-The returned bool tells to the core if he has to continue running other defined listener methods
+The supported events can be found in **StbDbListeners** object.
 
 ## Plugins (Optional)
 That methods are called to integrate core menu  
