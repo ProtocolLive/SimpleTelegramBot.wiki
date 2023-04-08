@@ -1,0 +1,1 @@
+- [Forward](https://github.com/ProtocolLive/StbModuleForward) - Forward pictures and videos to admin
