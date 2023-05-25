@@ -20,7 +20,7 @@ public static function Listener():void;
 ```
 That method are called when a event registered in datababase occurs.  
 
-## Commands (Optional)
+## Commands (Required)
 ```php
 public static function Command_AAAAA():void;
 ```
