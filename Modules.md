@@ -39,6 +39,10 @@ public static function Install(
 ```
 That method are called by admin menu to install the module.
 
+### Tips
+
+- Run `parent::InstallCmd` before `parent::InstallHelper`;
+
 ## Listeners
 ```php
 public static function Listener(
