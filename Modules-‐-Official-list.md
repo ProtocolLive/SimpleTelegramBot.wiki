@@ -1,1 +1,2 @@
 - [Forward](https://github.com/ProtocolLive/StbModuleForward) - Forward pictures and videos to admin
+- [TalkAs](https://github.com/ProtocolLive/StbModuleTalkAs) - Talk as your bot
