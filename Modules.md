@@ -3,10 +3,9 @@
 2) **Have to** implements the interface `ProtocolLive\SimpleTelegramBot\StbInterfaces\StbModuleInterface`
 3) **Have to** call function DebugTrace() in first line of every method;
 4) The file structure **must be**:  `modules/MODULE_NAME/index.php`
-5) Global module **must have** an instalation file in Composer `bin` folder; (Example with [TalkAs](https://github.com/ProtocolLive/StbModuleTalkAs) module);
+5) Global module **must have** an install and uninstall script in Composer `bin` folder; (Example with [TalkAs](https://github.com/ProtocolLive/StbModuleTalkAs) module);
 
 # Methods
-All modules must be implements the interface `ProtocolLive\SimpleTelegramBot\StbInterfaces\StbModuleInterface`!
 
 ## Command
 ```php
