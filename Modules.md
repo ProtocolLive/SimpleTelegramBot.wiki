@@ -73,4 +73,3 @@ public static function Plugin_Buttons(
 ):void{
 ```
 Buttons to be added to admin module menu  
-⚠️ Dont use the line 0
