@@ -4,7 +4,9 @@ The "plugin - buttons" are buttons that you can add in SimpleTelegramBot menus:
 ```php
   public static function PluginButton_Admin(
     StbDatabase $Db,
-    TblMarkupInline $Markup
+    TblMarkupInline $Markup,
+    int $Line,
+    int $Column
   ):void{}
 ```
 ### Module menu
