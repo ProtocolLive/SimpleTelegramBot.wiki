@@ -65,11 +65,5 @@ public static function Uninstall(
 ```
 That method are called by admin menu to uninstall the module.
 
-## Plugin - Buttons
-```php
-public static function Plugin_Buttons(
-  StbDatabase $Db,
-  TblMarkupInline $Markup
-):void{
-```
-Buttons to be added to admin module menu  
+## Plugin
+See session [Plugin - Buttons](https://github.com/ProtocolLive/SimpleTelegramBot/wiki/Plugin-%E2%80%90-Buttons)
