@@ -5,6 +5,9 @@
 4) The file structure **must be**:  `modules/MODULE_NAME/index.php`
 5) Global module **must have** an install and uninstall script in Composer `bin` folder; (Example with [TalkAs](https://github.com/ProtocolLive/StbModuleTalkAs) module);
 
+# Notes
+- There is a parent class called ```ProtocolLive\SimpleTelegramBot\StbObjects\StbModuleHelper``` with helpers;
+
 # Methods
 
 ## Command
